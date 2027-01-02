@@ -1,0 +1,34 @@
+{
+    "manifest_version": 3,
+    "name": "LeetSync",
+    "version": "1.0.0",
+    "description": "Automatically sync accepted LeetCode daily solutions to GitHub.",
+    "permissions": [
+        "storage"
+    ],
+    "host_permissions": [
+        "https://leetcode.com/*",
+        "http://127.0.0.1:8000/*"
+    ],
+    "background": {
+        "service_worker": "background.js"
+    },
+    "action": {
+        "default_popup": "popup.html",
+        "default_title": "LeetSync"
+    },
+    "content_scripts": [
+        {
+            "matches": ["https://leetcode.com/*"],
+            "js": ["content.js"],
+            "run_at": "document_start",
+            "world": "ISOLATED"
+        },
+        {
+            "matches": ["https://leetcode.com/*"],
+            "js": ["interceptor.js"],
+            "run_at": "document_start",
+            "world": "MAIN"
+        }
+    ]
+}

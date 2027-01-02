@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>LeetSync</title>
+
+    <style>
+        body {
+            width: 300px;
+            padding: 18px;
+            font-family: Arial, sans-serif;
+            background: #111827;
+            color: #ffffff;
+        }
+
+        h2 {
+            color: #34d399;
+            margin-bottom: 5px;
+        }
+
+        p {
+            color: #9ca3af;
+            font-size: 13px;
+        }
+
+        input {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 10px;
+            margin: 8px 0;
+            border: 1px solid #374151;
+            border-radius: 6px;
+            background: #1f2937;
+            color: white;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 8px;
+            border: none;
+            border-radius: 6px;
+            background: #10b981;
+            color: white;
+            cursor: pointer;
+        }
+
+        #status {
+            margin-top: 12px;
+            font-size: 13px;
+            overflow-wrap: anywhere;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>LeetSync</h2>
+    <p>LeetCode to GitHub automation</p>
+
+    <label for="apiKey">Backend API Key</label>
+
+    <input
+        type="password"
+        id="apiKey"
+        placeholder="Enter your API key"
+    >
+
+    <button id="save">Save Configuration</button>
+
+    <button id="test">Test Connection</button>
+
+    <div id="status"></div>
+
+    <script src="popup.js"></script>
+
+</body>
+</html>
